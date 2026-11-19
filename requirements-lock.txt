@@ -1,0 +1,13 @@
+PyYAML==6.0.3
+datasets==5.0.1
+gluonts==0.15.1
+numpy==1.26.4
+orjson==3.11.9
+pandas==2.3.3
+pyarrow==25.0.1
+python-dotenv==1.2.2
+scipy==1.17.1
+statsforecast==2.1.1
+torch==2.13.0
+tqdm==4.70.0
+utilsforecast==0.2.16

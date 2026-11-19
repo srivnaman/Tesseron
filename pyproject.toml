@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tesseron"
+version = "1.0.0"
+description = "Tesseron: a pretrained patch MLP-Mixer for low-latency probabilistic forecasting"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = ["torch", "numpy", "pyarrow"]
+
+[project.optional-dependencies]
+eval = ["gluonts", "statsforecast", "pandas", "python-dotenv"]
+dev = ["pytest"]
+
+[tool.hatch.build]
+packages = ["tesseron", "benchmark"]

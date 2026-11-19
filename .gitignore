@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv*/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Outputs: reproduced by running the code, not by cloning it
+results/*
+!results/gift_eval_results.csv
+outputs/
+gift-eval/
+*.ckpt
+*.pt
+*.safetensors
+logs/
+*.log
+
+# Local environment
+.env

@@ -1,0 +1,20 @@
+{
+  "name": "Tesseron-Lag",
+  "model": {
+    "p": 16,
+    "d": 152,
+    "model_class": "EchoMixer",
+    "plan": "AAMAAM",
+    "n_heads": 4
+  },
+  "train": {
+    "optimizer": "muon",
+    "muon_lr_mult": 4.0
+  },
+  "audit_csv": "audit_with_synth.csv",
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

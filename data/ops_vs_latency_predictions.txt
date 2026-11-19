@@ -1,0 +1,25 @@
+# Frozen PREDICTED section of an ops_vs_latency.py run made before the comparison models of timing session A had
+# been timed (their latencies predicted from operation counts alone). Read by ops_vs_latency.py for the
+# out-of-sample check; do not regenerate.
+PREDICTED batch-1 H 48 ms from the all-rows op fit (rows without a measured latency):
+   FlowState-r1.1               5090    12.85   Jetson   142.92
+   Kairos-10m                   5090    21.24   Jetson   231.25
+   Kairos-10m (1 pass)          5090    10.77   Jetson   120.65
+   Ours-11L-664080-fflip        5090     1.47   Jetson      nan
+   Ours-11L-664080-flip         5090     2.83   Jetson      nan
+   Ours-2L-668700-fflip         5090     0.60   Jetson      nan
+   Ours-2L-668700-flip          5090     1.11   Jetson      nan
+   Ours-5L-669K-fflip           5090     0.89   Jetson      nan
+   Ours-5L-669K-fflipclamp      5090     0.95   Jetson      nan
+   Ours-5L-669K-flip            5090     1.69   Jetson      nan
+   Ours-5L-669K-flipclamp       5090     1.75   Jetson      nan
+   TimeSSM-2.5M                 5090     2.19   Jetson    26.25
+   Timestral-5M                 5090    11.46   Jetson   127.99
+   Timestral-5M (1 pass)        5090     5.77   Jetson    66.37
+   TinyCast-146505 (flip)       5090     5.26   Jetson    60.68
+   Toto-2.0-4m                  5090     4.95   Jetson    57.31
+   goia-forecast-nano           5090     1.60   Jetson    19.46
+   TinyCast-146505              5090      nan   Jetson    31.52
+   chronos-base                 5090      nan   Jetson  2029.04
+   chronos-small                5090      nan   Jetson  1174.97
+

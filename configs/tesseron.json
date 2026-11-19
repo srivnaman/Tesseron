@@ -1,0 +1,18 @@
+{
+  "name": "Tesseron",
+  "model": {
+    "p": 16,
+    "d": 144,
+    "n_layers": 5
+  },
+  "train": {
+    "optimizer": "muon",
+    "muon_lr_mult": 4.0
+  },
+  "audit_csv": "audit_with_synth.csv",
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

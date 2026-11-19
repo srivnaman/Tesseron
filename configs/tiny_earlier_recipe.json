@@ -1,0 +1,24 @@
+{
+  "name": "669K model, earlier recipe (AdamW, no synthetic data, no snapshots)",
+  "model": {
+    "p": 32,
+    "d": 120,
+    "n_layers": 5
+  },
+  "train": {
+    "optimizer": "adamw",
+    "synthetic_share": null,
+    "synthetic_weights": null,
+    "snapshot_every": 0,
+    "snapshot_count": 0
+  },
+  "audit_path": "data/per_logical_dataset_stage2.csv",
+  "note": "corpus: GIFT-Eval-Pretrain only (no synthetic series); trained on 2 GPUs with the same global batch",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}
