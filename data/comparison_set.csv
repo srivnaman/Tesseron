@@ -1,0 +1,171 @@
+entry,type,declared_leakage,parameters,MASE,CRPS,status
+EXAONE-Forecast-Agent,agentic,No,,0.6099,0.4185,excluded: agentic
+STRIDE w/ Synapse,agentic,No,,0.6254,0.4233,excluded: agentic
+Taichu-TimeSeries-Agent-v2,agentic,No,,0.6288,0.4278,excluded: agentic
+PDM-Nano,zero-shot,No,,0.6370,0.4333,excluded: more than 10M parameters
+HCR,agentic,No,,0.6458,0.4406,excluded: agentic
+Morpheus-2.0,pretrained,No,,0.6459,0.4547,excluded: size not disclosed
+TSRouter,agentic,No,,0.6469,0.4403,excluded: agentic
+TIMEHEDGE,agentic,No,,0.6497,0.4438,excluded: agentic
+LS-MoE,agentic,No,,0.6500,0.4447,excluded: agentic
+TW3Cast,agentic,No,,0.6511,0.4507,excluded: agentic
+PERSONA-AI-T4,agentic,No,,0.6514,0.4445,excluded: agentic
+TimeH2O-v1,zero-shot,No,,0.6536,0.4405,excluded: more than 10M parameters
+limix_moe,agentic,No,,0.6538,0.4480,excluded: agentic
+LS-Agent,agentic,No,,0.6548,0.4476,excluded: agentic
+PDM-Pico,zero-shot,No,,0.6548,0.4456,excluded: more than 10M parameters
+CastStar,agentic,No,,0.6552,0.4453,excluded: agentic
+OpenTSLM-TeeMoE,agentic,No,,0.6560,0.4489,excluded: agentic
+RegLab-AH-2,agentic,No,,0.6572,0.4453,excluded: agentic
+Timestral-209M,zero-shot,No,,0.6575,0.4460,excluded: more than 10M parameters
+TurkForecast-FM-Chronos2-LoRA-v1,fine-tuned,No,,0.6582,0.4230,excluded: fine-tuned
+Timestral-123M,zero-shot,No,,0.6589,0.4476,excluded: more than 10M parameters
+ChakraTS-Lab,agentic,No,,0.6603,0.4520,excluded: agentic
+ForecastMate,agentic,No,,0.6606,0.4554,excluded: agentic
+t0-gamma,pretrained,No,,0.6608,0.4520,excluded: more than 10M parameters
+RAES-Conductance-Ensemble,agentic,Yes,,0.6630,0.4555,excluded: agentic
+IK-QuadTSFM,agentic,No,,0.6630,0.4544,excluded: agentic
+RegLab-AH-1,agentic,No,,0.6646,0.4543,excluded: agentic
+FastCastrage,agentic,No,,0.6658,0.4559,excluded: agentic
+Falcon-Agent,agentic,No,,0.6658,0.4544,excluded: agentic
+Falcon-2.0,pretrained,No,,0.6660,0.4863,excluded: size not disclosed
+Lingjiang2.0,zero-shot,No,,0.6664,0.4565,excluded: size not disclosed
+TimesFM-3,zero-shot,No,,0.6668,0.4557,excluded: more than 10M parameters
+Prism,agentic,No,,0.6676,0.4557,excluded: agentic
+Taichu-TimeSeries-Agent,agentic,No,,0.6694,0.4635,excluded: agentic
+ChakraTS,pretrained,No,30000000,0.6705,0.4609,excluded: more than 10M parameters
+RAES-Conductance-Ensemble-V,agentic,No,,0.6708,0.4638,excluded: agentic
+QiYao-M,pretrained,No,,0.6711,0.4608,excluded: size not disclosed
+RacineCast-1,agentic,No,,0.6716,0.4598,excluded: agentic
+RacineCast-1-NC,agentic,No,,0.6719,0.4596,excluded: agentic
+Simons-297M,zero-shot,No,,0.6731,0.4574,excluded: more than 10M parameters
+EXAONE-Forecast,zero-shot,No,,0.6733,0.4600,excluded: size not disclosed
+STRIDE (+Timer-S1),pretrained,No,,0.6744,0.4635,excluded: more than 10M parameters
+STRIDE (+Chronos-2),pretrained,No,,0.6745,0.4544,excluded: more than 10M parameters
+TimeRouter,agentic,No,,0.6746,0.4696,excluded: agentic
+Simons-178M,zero-shot,No,,0.6754,0.4609,excluded: more than 10M parameters
+Toto-2.0-FnF,agentic,No,,0.6762,0.4634,excluded: agentic
+TSOrchestra,agentic,No,,0.6768,0.4680,excluded: agentic
+TiRex-2-Pretrained,pretrained,No,,0.6777,0.4669,excluded: more than 10M parameters
+Timestral-28M,zero-shot,No,27821184,0.6780,0.4610,excluded: more than 10M parameters
+Cobra-Agent,agentic,No,,0.6782,0.4624,excluded: agentic
+Toto-2.0-2.5B-FT,fine-tuned,No,,0.6791,0.4634,excluded: fine-tuned
+MoiraiAgent-leaking,agentic,Yes,,0.6792,0.4717,excluded: agentic
+iAmTime,pretrained,No,,0.6795,0.4647,excluded: more than 10M parameters
+metis-autocast,agentic,No,,0.6796,0.4621,excluded: agentic
+Simons-60M,zero-shot,No,,0.6812,0.4654,excluded: more than 10M parameters
+DeOSAlphaTimeGPTPredictor-2025,zero-shot,No,,0.6815,0.4663,excluded: size not disclosed
+Granite-timeseries-ensemble-r1-probabilistic,agentic,No,,0.6830,0.4707,excluded: agentic
+Granite-timeseries-ensemble-r1-iqr,agentic,No,,0.6840,0.4706,excluded: agentic
+PDM-Femto,zero-shot,No,6180000,0.6843,0.4676,included
+Granite-PatchTST-FM-r2,zero-shot,No,,0.6846,0.4672,excluded: more than 10M parameters
+Simons-25M,zero-shot,No,25121568,0.6860,0.4683,excluded: more than 10M parameters
+t0-beta,pretrained,No,,0.6865,0.4738,excluded: more than 10M parameters
+Falcon-X,pretrained,No,,0.6873,0.4857,excluded: size not disclosed
+TimeH2O-v1-tiny,zero-shot,No,5825636,0.6874,0.4683,included
+Tabby,fine-tuned,No,,0.6880,0.4758,excluded: fine-tuned
+MoiraiAgent,agentic,No,,0.6887,0.4756,excluded: agentic
+Credence,agentic,No,,0.6907,0.4722,excluded: agentic
+ZooCast-Top1,agentic,No,,0.6922,0.4822,excluded: agentic
+tafsut,pretrained,No,,0.6926,0.4809,excluded: more than 10M parameters
+Zeus,pretrained,No,,0.6931,0.4803,excluded: more than 10M parameters
+Timer-S1,pretrained,No,,0.6934,0.4853,excluded: more than 10M parameters
+Toto-2.0-2.5B,pretrained,No,,0.6956,0.4759,excluded: more than 10M parameters
+Migas-1.0,pretrained,No,,0.6972,0.5975,excluded: point forecaster (CRPS equals ND in all 97 configurations)
+TiRex-2-Zeroshot,zero-shot,No,,0.6973,0.4781,excluded: more than 10M parameters
+Chronos-2,pretrained,No,,0.6978,0.4854,excluded: more than 10M parameters
+Samay,agentic,No,,0.6980,0.4770,excluded: agentic
+TSOrchestra-test,fine-tuned,Yes,,0.6981,0.4740,excluded: fine-tuned
+Synapse,agentic,No,,0.6986,0.4794,excluded: agentic
+Toto-2.0-1B,pretrained,No,,0.6992,0.4784,excluded: more than 10M parameters
+EFG-base,zero-shot,No,,0.7006,0.4816,excluded: size not disclosed
+Xihe-ultra,zero-shot,No,,0.7011,0.4880,excluded: size not disclosed
+Granite-FlowState-r1.1,zero-shot,No,18524928,0.7014,0.4901,excluded: more than 10M parameters
+FlowState-r1.1,zero-shot,No,18524928,0.7015,0.4866,excluded: more than 10M parameters
+Toto-2.0-313m,pretrained,No,,0.7028,0.4814,excluded: more than 10M parameters
+Tabby-Pretrain,pretrained,No,,0.7040,0.4827,excluded: more than 10M parameters
+Timestral-5M,zero-shot,No,5208960,0.7049,0.4789,included
+TimesFM-2.5,zero-shot,No,,0.7050,0.4903,excluded: more than 10M parameters
+TimeCopilot,agentic,No,,0.7051,0.4831,excluded: agentic
+PatchTST-FM-r1,zero-shot,No,,0.7069,0.4829,excluded: more than 10M parameters
+ValBestSingle-cmtt,agentic,No,,0.7070,0.6043,excluded: agentic
+PCFM,pretrained,No,,0.7089,0.4806,excluded: more than 10M parameters
+HART-36M,zero-shot,No,,0.7101,0.4895,excluded: more than 10M parameters
+LongSeer-v1.0,zero-shot,No,,0.7101,0.4907,excluded: size not disclosed
+Xihe-max,zero-shot,No,,0.7109,0.4905,excluded: size not disclosed
+Reverso,zero-shot,No,2609585,0.7112,0.6103,excluded: point forecaster (CRPS equals ND in all 97 configurations)
+TTM-R3-FT,fine-tuned,No,,0.7133,0.5111,excluded: fine-tuned
+VISIT-2.0,pretrained,No,,0.7138,0.4996,excluded: size not disclosed
+Mobius-0,zero-shot,No,,0.7140,0.4959,excluded: size not disclosed
+TiRex,zero-shot,No,,0.7158,0.4885,excluded: more than 10M parameters
+Granite-PatchTST-FM-r1,zero-shot,No,,0.7171,0.4877,excluded: more than 10M parameters
+Toto-2.0-22m,pretrained,No,21915584,0.7188,0.4963,excluded: more than 10M parameters
+Chronos-2-Synth,zero-shot,No,,0.7203,0.4958,excluded: more than 10M parameters
+TTM-R3-PT,pretrained,No,14574015,0.7240,0.5195,excluded: more than 10M parameters
+t0-alpha,pretrained,No,,0.7240,0.4941,excluded: more than 10M parameters
+FlowState-9.1M,zero-shot,No,9069312,0.7262,0.5019,included
+Reverso-Small,zero-shot,No,550161,0.7263,0.6265,excluded: point forecaster (CRPS equals ND in all 97 configurations)
+Moirai2,pretrained,No,11387208,0.7281,0.5164,excluded: more than 10M parameters
+Kairos_50m,zero-shot,No,,0.7422,0.5482,excluded: more than 10M parameters
+Yug,pretrained,No,,0.7443,0.5287,excluded: more than 10M parameters
+Kairos_23m,zero-shot,No,23000965,0.7480,0.5544,excluded: more than 10M parameters
+Toto_Open_Base_1.0,zero-shot,No,,0.7501,0.5173,excluded: more than 10M parameters
+sundial_base_128m,zero-shot,No,,0.7502,0.5590,excluded: more than 10M parameters
+Kairos_10m,zero-shot,No,9945477,0.7527,0.5541,included
+TimeSSM-2.5M,zero-shot,No,2525772,0.7544,0.5128,included
+TTM-R2-Finetuned,fine-tuned,Yes,,0.7561,0.5828,excluded: fine-tuned
+Toto-2.0-4m,pretrained,No,4144448,0.7565,0.5242,included
+timesfm_2_0_500m,pretrained,Yes,,0.7581,0.5504,excluded: declares test-data leakage
+CHARM,zero-shot,No,63300000,0.7582,0.4776,excluded: more than 10M parameters
+Reverso-Nano,zero-shot,No,189881,0.7598,0.6610,excluded: point forecaster (CRPS equals ND in all 97 configurations)
+recursive-moirai-2,pretrained,No,9100000,0.7709,0.5345,included
+TabPFN-TS,zero-shot,No,11100000,0.7709,0.5441,excluded: more than 10M parameters
+TinyCast,zero-shot,No,146505,0.7738,0.5454,included
+Metamorph1.0-4.5M,pretrained,No,4500000,0.7761,0.5549,included
+tabSutra_39M_v1.0,zero-shot,No,,0.7776,0.5318,excluded: more than 10M parameters
+PatchFM,zero-shot,No,,0.7783,0.5503,excluded: more than 10M parameters
+xLSTM-Mixer,deep-learning,No,,0.7804,0.5099,excluded: trained per dataset
+TempoPFN,zero-shot,No,38000000,0.7875,0.5327,excluded: more than 10M parameters
+TEMPO_ENSEMBLE,fine-tuned,Yes,,0.7878,0.4616,excluded: fine-tuned
+YingLong_300m,zero-shot,No,,0.7981,0.5483,excluded: more than 10M parameters
+CleanTS-65M,zero-shot,No,,0.7981,0.5433,excluded: more than 10M parameters
+Fracast-0,pretrained,Yes,,0.8071,0.5630,excluded: declares test-data leakage
+chronos_bolt_base,pretrained,Yes,,0.8076,0.5743,excluded: declares test-data leakage
+YingLong_110m,zero-shot,No,,0.8093,0.5574,excluded: more than 10M parameters
+goia-forecast-nano-v0,zero-shot,No,4728051,0.8152,0.5527,included
+Metamorph1.0,pretrained,No,,0.8173,0.5520,excluded: size not disclosed
+chronos_bolt_small,pretrained,Yes,,0.8221,0.5767,excluded: declares test-data leakage
+YingLong_50m,zero-shot,No,,0.8224,0.5667,excluded: more than 10M parameters
+FLAIR,statistical,No,,0.8384,0.5871,excluded: statistical
+PatchTST,deep-learning,No,,0.8486,0.5870,excluded: trained per dataset
+Super-Linear,pretrained,Yes,2500000,0.8568,0.7426,excluded: declares test-data leakage
+VisionTS,zero-shot,No,,0.8633,0.7550,excluded: point forecaster (CRPS equals ND in all 97 configurations)
+DLinear-t,deep-learning,No,,0.8693,0.6318,excluded: trained per dataset
+Chronos_large,pretrained,Yes,,0.8696,0.6473,excluded: declares test-data leakage
+LiteSpecFormer,zero-shot,No,,0.8711,0.6212,excluded: more than 10M parameters
+Moirai_large,zero-shot,No,,0.8749,0.5989,excluded: more than 10M parameters
+Chronos_base,pretrained,Yes,,0.8758,0.6521,excluded: declares test-data leakage
+TimeTron-v2-33M,pretrained,Yes,,0.8794,0.6122,excluded: declares test-data leakage
+YingLong_6m,zero-shot,No,7319566,0.8802,0.6090,included
+Chronos_small,pretrained,Yes,,0.8917,0.6630,excluded: declares test-data leakage
+iTransformer,deep-learning,No,,0.8932,0.6203,excluded: trained per dataset
+Moirai_base,zero-shot,No,,0.9010,0.6095,excluded: more than 10M parameters
+TFT,deep-learning,No,,0.9153,0.6047,excluded: trained per dataset
+N-BEATS,deep-learning,No,,0.9377,0.8159,excluded: trained per dataset
+Moirai_small,zero-shot,No,13827528,0.9461,0.6504,excluded: more than 10M parameters
+Seasonal_Naive,statistical,No,,1.0000,1.0000,excluded: statistical
+Lingjiang,zero-shot,No,,1.0047,0.6208,excluded: size not disclosed
+FFM,deep-learning,No,,1.0169,0.7038,excluded: trained per dataset
+TTM-R2-Pretrained,pretrained,Yes,4243536,1.0196,0.8734,excluded: declares test-data leakage
+DLinear,deep-learning,No,,1.0608,0.8456,excluded: trained per dataset
+Auto_Arima,statistical,No,,1.0736,0.9117,excluded: statistical
+TimesFM,pretrained,Yes,,1.0771,0.6804,excluded: declares test-data leakage
+TTM-R1-Pretrained,pretrained,Yes,,1.0791,0.8913,excluded: declares test-data leakage
+Auto_Theta,statistical,No,,1.0900,1.2437,excluded: statistical
+TIDE,deep-learning,No,,1.0914,0.7715,excluded: trained per dataset
+Auto_ETS,statistical,No,,1.2117,7.4890,excluded: statistical
+Lag-Llama,pretrained,Yes,2449299,1.2276,0.8804,excluded: declares test-data leakage
+Naive,statistical,No,,1.2698,1.5912,excluded: statistical
+VISIT-1.0,pretrained,No,,1.2698,1.5912,excluded: size not disclosed
+DeepAR,deep-learning,No,,1.3435,0.8531,excluded: trained per dataset
+Crossformer,deep-learning,No,,2.5739,1.6366,excluded: trained per dataset

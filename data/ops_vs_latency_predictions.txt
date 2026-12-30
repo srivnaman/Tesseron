@@ -1,6 +1,5 @@
-# Frozen PREDICTED section of an ops_vs_latency.py run made before the comparison models of timing session A had
-# been timed (their latencies predicted from operation counts alone). Read by ops_vs_latency.py for the
-# out-of-sample check; do not regenerate.
+# Latencies predicted from operation counts alone, before the comparison models below had been timed. The Jetson
+# predictions are the out-of-sample check of the paper (Table 2). "Ours" are configurations of our own model.
 PREDICTED batch-1 H 48 ms from the all-rows op fit (rows without a measured latency):
    FlowState-r1.1               5090    12.85   Jetson   142.92
    Kairos-10m                   5090    21.24   Jetson   231.25

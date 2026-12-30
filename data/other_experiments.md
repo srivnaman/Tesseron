@@ -11,6 +11,7 @@ rows marked test were read once on the test split. The per-configuration results
 | Does it hold at full length? | same, 762,646 steps, validation | 3 | -2.86% / -2.73%, every seed |
 | Does validation predict the test margin? | same, test | 3 | -1.20% / -1.19%, smaller than on validation |
 | Is depth at a fixed size better? | 8 blocks of width 160 vs 5 blocks of width 208 | 2 | +1.92% / +1.91% (worse) |
+| Does the horizon weight help? | earlier version of the model without vs with the weight, test | 1 | +3.09% / +3.83% (worse); long horizons +0.42% / +1.28%, intervals include zero |
 | Does training five times longer help? | full length vs 150k steps, Tesseron | 3 | -0.6% to -1.5% MASE |
 | Does the training recipe help at 669K parameters? | synthetic data, Muon and snapshots vs none, test, each in its own final inference configuration | 3 vs 5 | -2.75% / -1.70% |
 | Does checkpoint averaging help? | average of 8 snapshots vs the last, validation | 3 | -0.4% to -0.8% MASE |

@@ -5,7 +5,7 @@ TempoPFN (Apache-2.0) is not vendored: clone it at the pinned commit and point `
     git clone https://github.com/automl/TempoPFN && git -C TempoPFN checkout 5969ec6ddbded5a8d2976d42504c1ae436a2f1b3
     export TEMPOPFN_SRC=$PWD/TempoPFN
 
-Run generation in its own CPU environment (``envs/synth.txt``)::
+Run generation in its own CPU environment (section [synth] of ``environments.txt``)::
 
     # the pool of the paper: 2.19M series of length 2560 (about 21 GB), chunk by chunk with fixed seeds
     python -m tesseron.synthetic pool --out $SYNTH_ROOT --procs 8

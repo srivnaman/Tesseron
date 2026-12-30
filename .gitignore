@@ -14,10 +14,12 @@ dist/
 # Outputs: reproduced by running the code, not by cloning it
 results/*
 !results/gift_eval_results.csv
+!results/latency.csv
 outputs/
 gift-eval/
 *.ckpt
 *.pt
+!weights/*.pt
 *.safetensors
 logs/
 *.log

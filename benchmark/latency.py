@@ -8,7 +8,7 @@ Protocol: the frozen GIFT-Eval contexts of ``data/bench_contexts_L1024.npz`` (10
 each model in the inference configuration of its score (``benchmark/adapters.py``); 20 untimed warm-up calls,
 then the median wall time of 100 calls, each bracketed by device synchronization; the reported value is the
 median of three such sweeps. On a Jetson (``--energy``), whole-board input-rail energy is integrated over a further
-run of calls. Each model family runs in its own environment (``envs/``), all writing into one ``--out``.
+run of calls. Each model family runs in its own environment (``environments.txt``), all writing into one ``--out``.
 """
 from __future__ import annotations
 

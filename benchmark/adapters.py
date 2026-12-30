@@ -3,7 +3,7 @@
 Every adapter follows the comparison model's official inference code and its published inference
 configuration; ``notes`` states where the timed call differs from the configuration behind the model's
 GIFT-Eval score. The packages of different models conflict, so each family runs in its own environment
-(``envs/``); every adapter imports its package lazily.
+(``environments.txt``); every adapter imports its package lazily.
 
 Model specs (``build_adapter``)::
 
@@ -609,7 +609,7 @@ class KairosAdapter(Adapter):
         try:
             import tsfm.model.kairos
         except ImportError as exc:
-            raise SystemExit(f"kairos: cannot import tsfm.model.kairos ({exc}); install Kairos (envs/)") from exc
+            raise SystemExit(f"kairos: cannot import tsfm.model.kairos ({exc}); install Kairos (environments.txt)") from exc
 
         self.net = AutoModel.from_pretrained(self.model_id, trust_remote_code=True)
         self.net.to(device).eval()
